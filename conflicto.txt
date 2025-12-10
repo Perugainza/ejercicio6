@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 "Cambio diferente en main" 
+=======
+"Cambio en conflic-branch" 
+>>>>>>> conflict-branch
